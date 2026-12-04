@@ -8,7 +8,7 @@
 <text x="146.9" y="162.0" font-size="10" font-weight="400" fill="#656d76" text-anchor="middle">Wed</text>
 <rect x="183.0" y="80.4" width="26.0" height="63.6" rx="3" fill="#79b58d"/>
 <text x="196.0" y="162.0" font-size="10" font-weight="400" fill="#656d76" text-anchor="middle">Thu</text>
-<rect x="232.1" y="75.4" width="26.0" height="68.6" rx="3" fill="#79b58d"/>
+<rect x="232.1" y="74.1" width="26.0" height="69.9" rx="3" fill="#79b58d"/>
 <text x="245.1" y="162.0" font-size="10" font-weight="400" fill="#656d76" text-anchor="middle">Fri</text>
 <rect x="281.3" y="62.3" width="26.0" height="81.7" rx="3" fill="#79b58d"/>
 <text x="294.3" y="162.0" font-size="10" font-weight="400" fill="#656d76" text-anchor="middle">Sat</text>
