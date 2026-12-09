@@ -5,44 +5,44 @@
     "episodesWatched": 6844,
     "genres": [
       {
-        "count": 138,
+        "count": 137,
         "genre": "Action",
-        "minutesWatched": 119344
+        "minutesWatched": 120677
       },
       {
-        "count": 88,
+        "count": 87,
         "genre": "Drama",
-        "minutesWatched": 57484
+        "minutesWatched": 58577
       },
       {
         "count": 82,
         "genre": "Adventure",
-        "minutesWatched": 133767
+        "minutesWatched": 134908
       },
       {
-        "count": 78,
+        "count": 77,
         "genre": "Comedy",
-        "minutesWatched": 112580
+        "minutesWatched": 113123
       },
       {
-        "count": 64,
+        "count": 61,
         "genre": "Supernatural",
-        "minutesWatched": 25720
-      },
-      {
-        "count": 52,
-        "genre": "Fantasy",
-        "minutesWatched": 81065
+        "minutesWatched": 26213
       },
       {
         "count": 51,
+        "genre": "Fantasy",
+        "minutesWatched": 81905
+      },
+      {
+        "count": 49,
         "genre": "Sci-Fi",
         "minutesWatched": 18043
       },
       {
-        "count": 37,
-        "genre": "Romance",
-        "minutesWatched": 8132
+        "count": 36,
+        "genre": "Mystery",
+        "minutesWatched": 38675
       }
     ],
     "hoursWatched": 2769.67,
@@ -50,19 +50,19 @@
     "minutesWatched": 166180,
     "statuses": [
       {
-        "count": 183,
+        "count": 186,
         "meanScore": 100,
         "status": "COMPLETED"
       },
       {
-        "count": 12,
-        "meanScore": 0,
-        "status": "CURRENT"
-      },
-      {
-        "count": 8,
+        "count": 16,
         "meanScore": 0,
         "status": "PLANNING"
+      },
+      {
+        "count": 7,
+        "meanScore": 0,
+        "status": "CURRENT"
       }
     ]
   },
@@ -85,27 +85,27 @@
     "updatedAt": 1796619579
   },
   "manga": {
-    "chaptersRead": 8172,
+    "chaptersRead": 8176,
     "count": 41,
     "genres": [
       {
-        "count": 33,
+        "count": 34,
         "genre": "Action"
       },
       {
-        "count": 25,
+        "count": 26,
         "genre": "Adventure"
       },
       {
-        "count": 19,
+        "count": 22,
         "genre": "Drama"
       },
       {
-        "count": 18,
+        "count": 20,
         "genre": "Supernatural"
       },
       {
-        "count": 14,
+        "count": 15,
         "genre": "Comedy"
       },
       {
@@ -113,18 +113,18 @@
         "genre": "Fantasy"
       },
       {
-        "count": 5,
+        "count": 6,
         "genre": "Sci-Fi"
       },
       {
-        "count": 5,
+        "count": 6,
         "genre": "Romance"
       }
     ],
     "meanScore": 0,
     "statuses": [
       {
-        "count": 23,
+        "count": 26,
         "meanScore": 0,
         "status": "COMPLETED"
       },
