@@ -12,6 +12,6 @@
 <text x="245.1" y="162.0" font-size="10" font-weight="400" fill="#656d76" text-anchor="middle">Fri</text>
 <rect x="281.3" y="73.5" width="26.0" height="70.5" rx="3" fill="#79b58d"/>
 <text x="294.3" y="162.0" font-size="10" font-weight="400" fill="#656d76" text-anchor="middle">Sat</text>
-<rect x="330.4" y="74.6" width="26.0" height="69.4" rx="3" fill="#79b58d"/>
+<rect x="330.4" y="74.4" width="26.0" height="69.6" rx="3" fill="#79b58d"/>
 <text x="343.4" y="162.0" font-size="10" font-weight="400" fill="#656d76" text-anchor="middle">Sun</text>
 </svg>
