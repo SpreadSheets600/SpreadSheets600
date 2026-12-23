@@ -85,7 +85,7 @@
     "updatedAt": 1798019467
   },
   "manga": {
-    "chaptersRead": 8177,
+    "chaptersRead": 8178,
     "count": 41,
     "genres": [
       {
@@ -143,11 +143,11 @@
   },
   "user": {
     "about": "Just A CS student Who Loves Anime",
-    "avatar": "https://s4.anilist.co/file/anilistcdn/user/avatar/large/b6605449-3k3LTlfa3G4Y.png",
-    "bannerImage": "https://s4.anilist.co/file/anilistcdn/user/banner/b6605449-SRaAEPXUlDwl.jpg",
+    "avatar": "https://s4.anilist.co/file/anilistcdn/user/avatar/large/b6605449-smOX14Xd27t7.png",
+    "bannerImage": "https://s4.anilist.co/file/anilistcdn/user/banner/b6605449-s0sY4OWL7DgU.jpg",
     "createdAt": 1707029884,
     "id": 6605449,
     "name": "SpreadSheeets",
-    "updatedAt": 1798019467
+    "updatedAt": 1798031853
   }
 }
