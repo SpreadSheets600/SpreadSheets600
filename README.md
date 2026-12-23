@@ -1,5 +1,5 @@
 <!--START_SECTION:wallpaper-->
-<img src="https://raw.githubusercontent.com/SpreadSheets600/Wallpapers/master/Wallpapers/170.webp" alt="Soham Maity" width="100%">
+<img src="https://raw.githubusercontent.com/SpreadSheets600/Wallpapers/master/Wallpapers/91.png" alt="Soham Maity" width="100%">
 <!--END_SECTION:wallpaper-->
 
 <table width="100%">
