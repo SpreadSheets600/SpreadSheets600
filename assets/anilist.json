@@ -5,9 +5,9 @@
     "episodesWatched": 6844,
     "genres": [
       {
-        "count": 137,
+        "count": 138,
         "genre": "Action",
-        "minutesWatched": 120677
+        "minutesWatched": 120788
       },
       {
         "count": 87,
@@ -85,7 +85,7 @@
     "updatedAt": 1798611893
   },
   "manga": {
-    "chaptersRead": 8186,
+    "chaptersRead": 8187,
     "count": 41,
     "genres": [
       {
@@ -144,10 +144,10 @@
   "user": {
     "about": "Just A CS student Who Loves Anime",
     "avatar": "https://s4.anilist.co/file/anilistcdn/user/avatar/large/b6605449-smOX14Xd27t7.png",
-    "bannerImage": "https://s4.anilist.co/file/anilistcdn/user/banner/b6605449-s0sY4OWL7DgU.jpg",
+    "bannerImage": "https://s4.anilist.co/file/anilistcdn/user/banner/b6605449-kdISoQ3bDfpl.jpg",
     "createdAt": 1707029884,
     "id": 6605449,
     "name": "SpreadSheeets",
-    "updatedAt": 1798611893
+    "updatedAt": 1798641504
   }
 }
